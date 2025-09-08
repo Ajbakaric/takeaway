@@ -1,0 +1,114 @@
+:root{
+  --text:#eaf1f6;
+  --muted:#c9d3dc;
+  --link:#d7e6ff;
+  --panel:rgba(18, 28, 38, .55); 
+  --panel-border:rgba(255,255,255,.18);
+  --underline:rgba(255,255,255,.5);
+  --underline-focus:#ffffff;
+  --btn-bg:#ffffff;
+  --btn-text:#21262d;
+  --radius:14px;
+  --shadow:0 20px 60px rgba(0,0,0,.35);
+  --w: 520px;
+}
+
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  color:var(--text);
+  overflow:hidden;        
+}
+
+
+.bg{
+  position:fixed; inset:0;
+  background:url("../img/bg.jpg") center/cover no-repeat;
+  transform:scale(1.02); /* tiny zoom for edge bleed */
+}
+.scrim{
+  position:fixed; inset:0;
+  background:linear-gradient(to bottom, rgba(10,12,16,.25), rgba(10,12,16,.65));
+}
+
+.center{
+  position:fixed; inset:0;
+  display:grid; place-items:center;
+  padding:24px;
+}
+
+
+.card{
+  width:min(var(--w), 92vw);
+  background:var(--panel);
+  border:1px solid var(--panel-border);
+  border-radius:var(--radius);
+  backdrop-filter: blur(14px) saturate(120%);
+  -webkit-backdrop-filter: blur(14px) saturate(120%);
+  box-shadow:var(--shadow);
+  padding:32px 36px;
+}
+.card h1{
+  margin:0 0 18px;
+  text-align:center;
+  font-weight:800;
+  letter-spacing:.2px;
+}
+
+.form{display:flex; flex-direction:column; gap:18px}
+
+
+.field input{
+  width:100%;
+  appearance:none;
+  background:transparent;
+  border:0;
+  border-bottom:1.4px solid var(--underline);
+  padding:12px 2px 10px;
+  color:var(--text);
+  font-size:16px;
+  outline:none;
+}
+.field input::placeholder{color:var(--muted)}
+.field input:focus{
+  border-bottom-color:var(--underline-focus);
+}
+
+
+.meta{
+  display:flex; justify-content:space-between; align-items:center;
+  margin-top:2px; gap:12px;
+  color:var(--muted); font-size:14px;
+}
+.remember{display:inline-flex; align-items:center; gap:8px; cursor:pointer}
+.remember input{accent-color:#fff}
+
+
+.btn{
+  margin-top:6px;
+  border:0; border-radius:10px;
+  background:var(--btn-bg); color:var(--btn-text);
+  font-weight:700; padding:14px 16px; cursor:pointer;
+}
+.btn:hover{filter:brightness(.98)}
+
+
+.subtle{
+  text-align:center; margin:12px 0 0; color:var(--muted); font-size:15px;
+}
+.link{color:var(--link); text-decoration:none}
+.link:hover{text-decoration:underline}
+
+
+.visually-hidden{
+  position:absolute !important; height:1px; width:1px; overflow:hidden;
+  clip:rect(1px,1px,1px,1px); white-space:nowrap; clip-path:inset(50%);
+}
+
+
+@media (max-width: 420px){
+  .card{padding:24px}
+}

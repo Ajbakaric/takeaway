@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Java Jam Coffee Bar</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <!-- Top strip with logo + nav -->
+  <header class="top">
+    <div class="top__wrap">
+      <div class="brand">
+        <img src="img\coffeelogo.jpg" alt="Java Jam Coffee Bar logo" />
+        <span class="brand__name">Java Jam Coffee Bar</span>
+      </div>
+      <nav aria-label="Primary" class="nav">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">My Account</a>
+        <a href="#">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="layout">
+      <!-- Left sidebar -->
+      <aside class="left">
+        <h3 class="left__title">Coffee Nature</h3>
+        <form class="filters">
+          <div class="filter-group" role="group" aria-labelledby="coffee-nature">
+            <label><input type="radio" name="nature"> Cold</label>
+            <label><input type="radio" name="nature"> Hot</label>
+            <label><input type="radio" name="nature"> Medium</label>
+          </div>
+
+          <h3 class="left__title">Filter 2</h3>
+          <div class="filter-group">
+            <label><input type="checkbox" name="f2"> option 1</label>
+            <label><input type="checkbox" name="f2"> option 2</label>
+            <label><input type="checkbox" name="f2"> option 3</label>
+          </div>
+        </form>
+      </aside>
+
+      <!-- Main product column -->
+      <section class="maincol">
+        <div class="resultsbar">
+          <h2>15 Products found!!</h2>
+          <span class="count">4 out of 15 products</span>
+        </div>
+
+        <section class="products">
+          <!-- Card 1 -->
+          <article class="card">
+            <figure class="card__img">
+              <img src="img\coffeecup.jpg" alt="Streamed Coffee" />
+              <figcaption class="price">$4.99</figcaption>
+            </figure>
+            <div class="card__body">
+              <h3>Streamed Coffee</h3>
+              <ul>
+                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                <li>Maecenas vitae dui at mauris ultricies fringilla.</li>
+                <li>Aenean ut mi ut leo pharetra elementum feugiat sed nunc.</li>
+                <li>Integer quis mauris in leo efficitur congue.</li>
+              </ul>
+              <div class="actions">
+                <button class="btn">Add To Cart</button>
+                <button class="btn btn--muted">Buy</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <figure class="card__img">
+              <img src="img\coffeecup.jpg" alt="Honey Streamed Coffee" />
+              <figcaption class="price">$24.99</figcaption>
+            </figure>
+            <div class="card__body">
+              <h3>Honey Streamed Coffee</h3>
+              <ul>
+                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                <li>Maecenas vitae dui at mauris ultricies fringilla.</li>
+                <li>Aenean ut mi ut leo pharetra elementum feugiat sed nunc.</li>
+                <li>Integer quis mauris in leo efficitur congue.</li>
+              </ul>
+              <div class="actions">
+                <button class="btn">Add To Cart</button>
+                <button class="btn btn--muted">Buy</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <figure class="card__img">
+              <img src="img\coffeecup.jpg" alt="JJ's Special Latte" />
+              <figcaption class="price">$14.99</figcaption>
+            </figure>
+            <div class="card__body">
+              <h3>JJ's Special Latte</h3>
+              <ul>
+                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                <li>Maecenas vitae dui at mauris ultricies fringilla.</li>
+                <li>Aenean ut mi ut leo pharetra elementum feugiat sed nunc.</li>
+                <li>Integer quis mauris in leo efficitur congue.</li>
+              </ul>
+              <div class="actions">
+                <button class="btn">Add To Cart</button>
+                <button class="btn btn--muted">Buy</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="card">
+            <figure class="card__img">
+              <img src="img\coffeecup.jpg" alt="Expresso" />
+              <figcaption class="price">$34.99</figcaption>
+            </figure>
+            <div class="card__body">
+              <h3>Expresso</h3>
+              <ul>
+                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                <li>Maecenas vitae dui at mauris ultricies fringilla.</li>
+                <li>Aenean ut mi ut leo pharetra elementum feugiat sed nunc.</li>
+                <li>Integer quis mauris in leo efficitur congue.</li>
+              </ul>
+              <div class="actions">
+                <button class="btn">Add To Cart</button>
+                <button class="btn btn--muted">Buy</button>
+              </div>
+            </div>
+          </article>
+        </section>
+      </section>
+
+      <!-- Right sidebar -->
+      <aside class="right">
+        <h3 class="right__title">Advertise space</h3>
+        <div class="adcopy">
+          Duis non arcu quam. Quisque magna urna, aliquet quis rutrum sed, dapibus in libero. Suspendisse pulvinar arcu nulla, sed porta augue dapibus a. Class aptent taciti sociosqu ad litora torquent per conubia nostra. Maecenas pretium lorem nibh, eget ultricies orci blandit quis.
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footgrid">
+      <section>
+        <h4>About Java Jam Coffee Bar</h4>
+              <img src="img/cup.jpg" alt="About" class="footer-img" />
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque odio diam, blandit scelerisque lorem non, volutpat eleifend nunc.</p>
+      </section>
+      <section>
+        <h4>Additional Links</h4>
+        <ul>
+          <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+          <li>Maecenas vitae dui at mauris ultricies fringilla.</li>
+          <li>Aenean ut mi ut leo pharetra elementum feugiat sed nunc.</li>
+          <li>Integer quis mauris in leo efficitur congue.</li>
+        </ul>
+      </section>
+      <section>
+        <h4>Refund Policies</h4>
+        <ul>
+          <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+          <li>Maecenas vitae dui at mauris ultricies fringilla.</li>
+          <li>Aenean ut mi ut leo pharetra elementum feugiat sed nunc.</li>
+          <li>Integer quis mauris in leo efficitur congue.</li>
+        </ul>
+      </section>
+    </div>
+    <div class="copy">COPYRIGHT © 1991–2025 ALL RIGHT RESERVED.</div>
+  </footer>
+</body>
+</html>

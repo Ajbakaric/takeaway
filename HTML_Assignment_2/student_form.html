@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+</head>
+<body>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student Details</legend>
+
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter full name" required><br><br>
+
+      <label for="roll">Roll Number:</label>
+      <input type="text" id="roll" name="roll" placeholder="Enter roll number" required><br><br>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required><br><br>
+
+      <label>Gender:</label>
+      <input type="radio" id="male" name="gender" value="Male" required>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="Other">
+      <label for="other">Other</label><br><br>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="example@email.com" required><br><br>
+
+      <label for="phone">Phone Number:</label>
+      <input type="number" id="phone" name="phone" placeholder="1234567890" required><br><br>
+
+      <label for="address">Address:</label><br>
+      <textarea id="address" name="address" rows="3" cols="30" placeholder="Enter address here"></textarea><br><br>
+
+      <label for="course">Course Enrolled:</label>
+      <select id="course" name="course" required>
+        <option value="">--Select a course--</option>
+        <option value="html">HTML Basics</option>
+        <option value="css">CSS Fundamentals</option>
+        <option value="js">JavaScript Essentials</option>
+      </select><br><br>
+
+      <label>Hobbies/Interests:</label><br>
+      <input type="checkbox" id="sports" name="hobbies" value="Sports">
+      <label for="sports">Sports</label>
+      <input type="checkbox" id="music" name="hobbies" value="Music">
+      <label for="music">Music</label>
+      <input type="checkbox" id="reading" name="hobbies" value="Reading">
+      <label for="reading">Reading</label>
+      <input type="checkbox" id="coding" name="hobbies" value="Coding">
+      <label for="coding">Coding</label><br><br>
+
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+
+    </fieldset>
+  </form>
+</body>
+</html>
